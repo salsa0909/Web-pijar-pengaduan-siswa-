@@ -19,10 +19,10 @@ Aplikasi web untuk menyalurkan aspirasi, laporan, dan pengaduan siswa di lingkun
 
 Sesuaikan bagian berikut dengan stack yang digunakan pada repositori ini:
 
-* **Frontend:** `[Contoh: React / Next.js / Vite / Tailwind CSS]`
-* **Backend / API:** `[Contoh: Node.js / Express / Next.js Route Handlers / Serverless]`
-* **Database & Auth:** `[Contoh: PostgreSQL / MySQL / Supabase / Firebase]`
-* **Deployment:** `[Contoh: AI Studio / Vercel / VPS]`
+* **Frontend:** `React dan Next.js, Vite`
+* **Backend / API:** `Node.js`
+* **Database & Auth:** `MySQL`
+* **Deployment:** `AI Studio`
 
 ---
 
